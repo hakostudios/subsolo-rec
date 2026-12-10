@@ -106,6 +106,12 @@
   text-wrap: balance;
 }
 
+.house .room-name-long {
+  max-width: 17ch;
+  font-size: clamp(42px, 7.1vw, 108px);
+  line-height: .89;
+}
+
 .house .gallery-foot {
   bottom: max(14px, env(safe-area-inset-bottom));
   gap: clamp(12px, 3vw, 52px);
@@ -157,6 +163,7 @@ html:not(.js) .house .room figcaption {
   }
 
   .house .room-name { font-size: clamp(50px, 14.7vw, 97px); }
+  .house .room-name-long { font-size: clamp(36px, 10.5vw, 64px); }
   .house .room-film { margin: 0; }
   .house .room-list summary { gap: 9px; }
 }
@@ -164,6 +171,7 @@ html:not(.js) .house .room figcaption {
 @media (max-height: 510px) {
   .house .gallery-info { bottom: 66px; }
   .house .room-name { font-size: clamp(38px, 12svh, 71px); }
+  .house .room-name-long { font-size: clamp(24px, 9.5svh, 55px); }
   .gallery-head { top: max(8px, env(safe-area-inset-top)); }
   .house .gallery-foot { bottom: max(4px, env(safe-area-inset-bottom)); }
   .house .room-index { max-height: 57svh; overflow-y: auto; }

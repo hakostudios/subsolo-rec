@@ -229,6 +229,7 @@ function drawGallery(p,force=false){
   rooms.forEach((room,i)=>room.setAttribute("aria-hidden",String(i!==index)));
   counter.textContent=String(index+1).padStart(2,"0")+" / "+String(rooms.length).padStart(2,"0");
   roomName.textContent=title;
+  roomName.classList.toggle("room-name-long",rooms[index].hasAttribute("data-long-title"));
   roomFilm.dataset.film=film;roomFilm.dataset.title=title;roomFilm.href="assets/"+film+".mp4";
   indices.forEach((b,i)=>i===index?b.setAttribute("aria-current","true"):b.removeAttribute("aria-current"));
   arrows[0].disabled=index===0;arrows[1].disabled=index===lastRoom;
