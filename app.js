@@ -281,7 +281,6 @@ function updateMotion(){
   letterMotion?.revert();letterMotion=null;
   if(gs && trigger && !paused)letterMotion=gs.context(()=>{
     gs.fromTo(".manifest-word",{yPercent:i=>i<4?21:13,rotation:i=>i<4?1.4:-2,opacity:.47},{yPercent:0,rotation:0,opacity:1,stagger:.16,ease:"none",scrollTrigger:{trigger:".manifesto-title",start:"top 92%",end:"bottom 66%",scrub:.22}});
-    gs.fromTo(".cymatics",{rotation:-3,y:20},{rotation:3,y:-12,ease:"none",scrollTrigger:{trigger:".movement",start:"top bottom",end:"bottom top",scrub:true}});
     gs.to(".hero-center",{yPercent:18,opacity:.2,scale:.96,ease:"none",scrollTrigger:{trigger:hero,start:"top top",end:"bottom top",scrub:true}});
   });
   configureGallery();syncVideo();
