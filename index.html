@@ -3,9 +3,20 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090908"><meta name="description" content="Estúdio, produção musical, audiovisual e encontros no Rudge Ramos. Conheça a Subsolo REC e reserve seu espaço na cena independente do ABC.">
-  <meta property="og:image" content="assets/ensaio.jpg"><title>Subsolo REC — A frequência do underground</title>
+  <title>Subsolo REC — A frequência do underground</title>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://hakostudios.github.io/subsolo-rec/">
+  <meta property="og:title" content="Subsolo REC — A frequência do underground">
+  <meta property="og:description" content="Estúdio, produção musical, audiovisual e encontros no Rudge Ramos. Conheça a Subsolo REC e reserve seu espaço na cena independente do ABC.">
+  <meta property="og:image" content="https://hakostudios.github.io/subsolo-rec/assets/ensaio.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1050">
+  <meta property="og:image:height" content="870">
+  <meta property="og:image:alt" content="Sala de ensaio da Subsolo REC">
   <link rel="icon" href="assets/logo-marca.png"><link rel="stylesheet" href="tipo.css"><link rel="stylesheet" href="estilo.css"><link rel="stylesheet" href="frequencia.css">
   <script defer src="vendor/gsap.min.js"></script><script defer src="vendor/ScrollTrigger.min.js"></script><script defer src="mix.js"></script><script defer src="app.js"></script>
+  <link rel="stylesheet" href="casa.css">
   <script defer src="ondas.js"></script>
 </head>
 <body>
@@ -60,12 +71,60 @@
       <div class="movement-copy"><h2 class="eyebrow"><i></i> O Movimento</h2><p class="manifesto-title" aria-label="Mais que um estúdio. Um movimento cultural."><span aria-hidden="true" class="manifest-word">Mais</span> <span aria-hidden="true" class="manifest-word">que</span> <span aria-hidden="true" class="manifest-word">um</span> <span aria-hidden="true" class="manifest-word">estúdio.</span> <span aria-hidden="true" class="manifest-word second">Um</span> <span aria-hidden="true" class="manifest-word second">movimento</span> <span aria-hidden="true" class="manifest-word second">cultural.</span></p><p>Uma banda acerta o último compasso. No estúdio ao lado, alguém grava o primeiro verso. A Subsolo REC nasceu desse encontro entre quem faz música, imagem e cultura independente em São Bernardo do Campo.</p></div>
       <canvas class="sound-field" role="img" aria-label="Ondas douradas em camadas que se deformam ao mover o ponteiro, arrastar o dedo ou rolar a página."></canvas>
     </section>
-    <section id="casa" class="house" aria-labelledby="house-title"><div class="gallery-screen">
-      <div class="gallery-track"><figure class="room" data-title="Sala de ensaio" data-film="ensaio-2"><img src="assets/ensaio.webp" alt="Bateria, amplificadores e parede de tijolos na sala de ensaio." decoding="async" loading="lazy"><figcaption>Sala de ensaio</figcaption></figure><figure class="room" data-title="Estúdio" data-film="cinema/estudio"><img src="assets/estudio.webp" alt="Console, monitores e teclado no estúdio de gravação." decoding="async" loading="lazy"><figcaption>Estúdio</figcaption></figure><figure class="room" data-title="Lounge" data-film="cinema/lounge"><img src="assets/lounge.webp" alt="Sofá, teclado e guitarras no lounge." decoding="async" loading="lazy"><figcaption>Lounge</figcaption></figure><figure class="room" data-title="Área de eventos" data-film="cinema/eventos"><img src="assets/eventos.webp" alt="Salão escuro com refletores de teto e espaço de montagem." decoding="async" loading="lazy"><figcaption>Área de eventos</figcaption></figure><figure class="room" data-title="Bar" data-film="cinema/encerramento"><img src="assets/bar.webp" alt="Balcão e cartazes iluminados do bar." decoding="async" loading="lazy"><figcaption>Bar</figcaption></figure><figure class="room" data-title="Área externa" data-film="cinema/entrada"><img src="assets/externa.webp" alt="Mesas e luminárias suspensas junto à entrada da casa." decoding="async" loading="lazy"><figcaption>Área externa</figcaption></figure></div>
-      <div class="gallery-shade"></div><figure class="film-window"><img src="assets/cinema/ensaio.webp" loading="lazy" alt="A sala de ensaio da Subsolo iluminada de azul"><video class="teaser" muted loop playsinline preload="none" aria-hidden="true"></video><a class="screen-play" data-film="cinema/filme" data-title="Filme da casa" href="assets/cinema/filme.mp4"><b aria-hidden="true">▶</b> Filme da casa <small>00:19</small></a></figure><h2 class="display" id="house-title">A CASA<span>.</span></h2>
-      <div class="gallery-info"><div><span class="counter">01 <b>/ 06</b></span><h3 class="room-name">Sala de ensaio</h3></div><a class="room-film pill" href="assets/ensaio-2.mp4" data-film="ensaio-2" data-title="Sala de ensaio"><span>▷</span> Ver este ambiente</a></div>
-      <div class="gallery-foot"><details class="room-list"><summary>Índice dos ambientes <b>＋</b></summary><div class="room-index" aria-label="Selecionar ambiente"><button aria-label="Sala de ensaio" title="Sala de ensaio" aria-current="true">Sala de ensaio</button><button aria-label="Estúdio" title="Estúdio">Estúdio</button><button aria-label="Lounge" title="Lounge">Lounge</button><button aria-label="Área de eventos" title="Área de eventos">Área de eventos</button><button aria-label="Bar" title="Bar">Bar</button><button aria-label="Área externa" title="Área externa">Área externa</button></div></details><div class="arrows"><button data-step="-1" aria-label="Ambiente anterior">←</button><button data-step="1" aria-label="Próximo ambiente">→</button></div></div>
-    </div></section>
+    <section id="casa" class="house" aria-labelledby="house-title">
+      <div class="gallery-screen">
+        <div class="gallery-track">
+          <figure class="room portrait" data-film="cinema/estudio" style="--foco:50% 55%">
+            <div class="room-image"><img src="assets/casa/mesa-768.webp" srcset="assets/casa/mesa-768.webp 768w, assets/casa/mesa-1152.webp 1152w" sizes="(max-width:680px) 100vw, 74vw" alt="Mesa de som, teclado e monitores diante da janela da cabine." decoding="async" loading="lazy"></div>
+            <figcaption>Mesa de som</figcaption>
+          </figure>
+          <figure class="room portrait" data-film="cinema/estudio" style="--foco:52% 58%">
+            <div class="room-image"><img src="assets/casa/estudio-768.webp" srcset="assets/casa/estudio-768.webp 768w, assets/casa/estudio-1536.webp 1536w" sizes="(max-width:680px) 100vw, 74vw" alt="Vista do estúdio de gravação com o teclado em primeiro plano." decoding="async" loading="lazy"></div>
+            <figcaption>Estúdio</figcaption>
+          </figure>
+          <figure class="room portrait" data-film="ensaio-2" style="--foco:50% 73%">
+            <div class="room-image"><img src="assets/casa/bateria-768.webp" srcset="assets/casa/bateria-768.webp 768w, assets/casa/bateria-1152.webp 1152w" sizes="(max-width:680px) 100vw, 74vw" alt="Bateria Tama e pratos diante da parede de tijolos iluminada em azul." decoding="async" loading="lazy"></div>
+            <figcaption>Sala de ensaio</figcaption>
+          </figure>
+          <figure class="room portrait" data-film="cinema/lounge" style="--foco:52% 47%">
+            <div class="room-image"><img src="assets/casa/lounge-768.webp" srcset="assets/casa/lounge-768.webp 768w, assets/casa/lounge-1152.webp 1152w" sizes="(max-width:680px) 100vw, 74vw" alt="Sofá e instrumentos no lounge, com piso de madeira e parede de tijolos." decoding="async" loading="lazy"></div>
+            <figcaption>Lounge</figcaption>
+          </figure>
+          <figure class="room" data-film="cinema/encerramento" style="--foco:37% 58%">
+            <div class="room-image"><img src="assets/casa/bar-768.webp" srcset="assets/casa/bar-768.webp 768w, assets/casa/bar-1536.webp 1536w" sizes="100vw" alt="Balcão de madeira do bar, geladeira de bebidas e luzes suspensas." decoding="async" loading="lazy"></div>
+            <figcaption>Bar</figcaption>
+          </figure>
+          <figure class="room" data-film="cinema/entrada" style="--foco:48% 53%">
+            <div class="room-image"><img src="assets/casa/patio-768.webp" srcset="assets/casa/patio-768.webp 768w, assets/casa/patio-1536.webp 1536w" sizes="100vw" alt="Mesas e luminárias redondas na área externa da Subsolo." decoding="async" loading="lazy"></div>
+            <figcaption>Área externa</figcaption>
+          </figure>
+        </div>
+        <div class="gallery-shade" aria-hidden="true"></div>
+        <div class="gallery-head">
+          <h2 id="house-title">A Casa<span>.</span></h2>
+          <a class="house-film" data-film="cinema/filme" data-title="Filme da casa" href="assets/cinema/filme.mp4"><span aria-hidden="true">▷</span> Filme da casa</a>
+        </div>
+        <div class="gallery-info">
+          <div><span class="counter" aria-hidden="true">01 / 06</span><h3 class="room-name">Mesa de som</h3></div>
+          <a class="room-film" href="assets/cinema/estudio.mp4" data-film="cinema/estudio" data-title="Mesa de som"><span aria-hidden="true">▷</span> Ver este ambiente</a>
+        </div>
+        <div class="gallery-foot">
+          <details class="room-list">
+            <summary>Ambientes <b aria-hidden="true">＋</b></summary>
+            <div class="room-index">
+              <button type="button" aria-current="true">Mesa de som</button>
+              <button type="button">Estúdio</button>
+              <button type="button">Sala de ensaio</button>
+              <button type="button">Lounge</button>
+              <button type="button">Bar</button>
+              <button type="button">Área externa</button>
+            </div>
+          </details>
+          <div class="gallery-progress" aria-hidden="true"><span></span></div>
+          <div class="arrows"><button type="button" data-step="-1" aria-label="Ambiente anterior" disabled>←</button><button type="button" data-step="1" aria-label="Próximo ambiente">→</button></div>
+        </div>
+      </div>
+    </section>
     <section class="join" id="contato" aria-labelledby="join-title">
       <canvas class="outro-wave" aria-hidden="true"></canvas><div class="join-disc" aria-hidden="true"><div class="disc-base"></div><img loading="lazy" src="assets/logo.png" alt=""></div>
       <div class="join-copy"><p class="eyebrow">Faça Parte</p><h2 id="join-title" class="display">Qual é a sua<br>próxima <em>criação?</em></h2><p>Traga sua faixa, sua banda ou sua ideia para a casa.</p><div class="contact-links"><a class="pill filled" href="https://wa.me/5511928306156?text=Oi%21%20Quero%20conversar%20sobre%20uma%20reserva%20na%20Subsolo%20REC." target="_blank" rel="noopener">WhatsApp <b>↗</b></a><a class="text-link" href="https://instagram.com/_subsolorec" target="_blank" rel="noopener">Instagram <b>↗</b></a><a class="pill booking-link" href="#reservas">Reservar <b>↓</b></a></div></div>
